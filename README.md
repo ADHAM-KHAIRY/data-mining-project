@@ -117,12 +117,12 @@ so each person owns one continuous block and can present it without jumping arou
 |---|---|---|---|
 | **Hamza** | 1 — Spam | Dataset, cleaning, new features, outliers, text cleaning, label encoding | A, B1–B5 |
 | **Abdo** | 1 — Spam | Split, TF-IDF, scaling, feature selection, SMOTE, training the 3 models | C, B6–B9 |
-| **Jana** | 1 — Spam | Metrics, confusion matrix, ROC, new e-mails, spam-word chart, conclusion | D, E, F, G |
+| **Jana** | 2 — Energy | Metrics, confusion matrix, ROC, new e-mails, spam-word chart, conclusion | D, E, F, G |
 | **Belal** | 2 — Energy | Dataset, charts, date features, encoding, outliers, feature selection | A, B1–B5, G |
 | **Baraa** | 2 — Energy | Split, scaling, training the 3 models, metrics | C, B6, F |
-| **Seif** | 2 — Energy | Predicted vs actual, new values, feature importance, conclusion, the time-split limit | D, E, G |
+| **Seif** | 3 — Baskets | Predicted vs actual, new values, feature importance, conclusion, the time-split limit | D, E, G |
 | **Tamer** | 3 — Baskets | Dataset and all the cleaning, up to the basket table | A, B1–B7 |
-| **Adham** | 3 — Baskets | Split, Apriori, metrics, train-vs-test check, recommendations, charts; plus `get_data.py`, this README and the final run of everything | C, D, E, F, G |
+| **Adham** | get_data.py | Split, Apriori, metrics, train-vs-test check, recommendations, charts; plus `get_data.py`, this README and the final run of everything | C, D, E, F, G |
 
 Why it is cut this way:
 
