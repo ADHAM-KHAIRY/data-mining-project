@@ -13,10 +13,13 @@ Three tasks, one notebook each. Every notebook follows the letters of the task s
 ## How to run
 
 ```bash
+python -m venv .venv
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-python get_data.py      # downloads the 3 datasets into data/ (only needed once)
-jupyter notebook        # open a notebook and press "Run All"
+jupyter notebook                   # open a notebook and press "Run All"
 ```
+
+The datasets are already in `data/`. `python get_data.py` downloads them again if needed.
 
 That is the whole repo: 3 notebooks, `get_data.py`, the `data/` folder and this file.
 
@@ -110,32 +113,32 @@ That is the whole repo: 3 notebooks, `get_data.py`, the `data/` folder and this 
 
 ## Who does what
 
-Three sub-teams, one per notebook. Inside a sub-team the notebook is cut in the order it runs,
-so each person owns one continuous block and can present it without jumping around.
+The notebooks are not equally hard, so the teams are not equally big.
 
-| Member | Notebook | Part | Letters |
+| Notebook | Difficulty | Team |
+|---|---|---|
+| 1 — Spam | Hardest: most code and the most ideas to explain (TF-IDF, SMOTE, five metrics) | Hamza, Abdo, Adham |
+| 3 — Baskets | Easy: little code, three people | Belal, Baraa, Jana |
+| 2 — Energy | Easiest: a standard regression, two people | Tamer, Seif |
+
+Inside each team the notebook is cut in the order it runs, so everyone owns one continuous block.
+
+| Member | Notebook | Owns | Letters |
 |---|---|---|---|
-| **Hamza** | 1 — Spam | Dataset, cleaning, new features, outliers, text cleaning, label encoding | A, B1–B5 |
-| **Abdo** | 1 — Spam | Split, TF-IDF, scaling, feature selection, SMOTE, training the 3 models | C, B6–B9 |
-| **Jana** | 2 — Energy | Metrics, confusion matrix, ROC, new e-mails, spam-word chart, conclusion | D, E, F, G |
-| **Belal** | 2 — Energy | Dataset, charts, date features, encoding, outliers, feature selection | A, B1–B5, G |
-| **Baraa** | 2 — Energy | Split, scaling, training the 3 models, metrics | C, B6, F |
-| **Seif** | 3 — Baskets | Predicted vs actual, new values, feature importance, conclusion, the time-split limit | D, E, G |
-| **Tamer** | 3 — Baskets | Dataset and all the cleaning, up to the basket table | A, B1–B7 |
-| **Adham** | get_data.py | Split, Apriori, metrics, train-vs-test check, recommendations, charts; plus `get_data.py`, this README and the final run of everything | C, D, E, F, G |
+| **Hamza** | 1 — Spam | Dataset, duplicates, new features, outliers, text cleaning, label encoding | A, B1–B5 |
+| **Abdo** | 1 — Spam | Split, TF-IDF, scaling, feature selection, SMOTE, "Train the models" | C, B6–B9 |
+| **Adham** | 1 — Spam | Metrics, confusion matrix, ROC, new e-mails, spam-word chart, conclusion | F, E, D, G |
+| **Belal** | 3 — Baskets | Dataset, all the cleaning, the basket table, first chart | A, B1–B7 |
+| **Baraa** | 3 — Baskets | Split, "Find the rules with Apriori", metrics, train-vs-test check | C, F, E |
+| **Jana** | 3 — Baskets | Recommendations for a new basket, the rule charts, conclusion | D, G |
+| **Tamer** | 2 — Energy | Dataset, first charts, date features, encoding, outliers, feature selection, split, scaling, "Train the models" | A, B1–B6, C |
+| **Seif** | 2 — Energy | Metrics, predicted vs actual, new values, feature importance, conclusion, "One honest limit" | F, E, D, G |
 
-Why it is cut this way:
+`get_data.py`, this README and the GitHub repo: Adham.
 
-* **Same job, different notebook.** Hamza, Belal and Tamer all do *data + preprocessing*.
-  Abdo and Baraa both do *split + models*. Jana and Seif both do *results*. People with the same
-  job can prepare together.
-* **Notebook 3 has two people** because it has no model comparison. Its cleaning part is the
-  biggest of the three, so it is one full share; Adham takes the rest and the small team-lead jobs.
-* **Everyone covers at least two letters of the task sheet**, so nobody is stuck with a part that
-  has nothing to be asked about.
+What to study for the individual questions, from the "Explained simply" section above:
 
-For the individual questions, each person should be able to:
-
-1. Run their own cells and say what each one does.
-2. Explain the words of their part using the "Explained simply" section above.
-3. Answer the "Things the doctor may ask" items that touch their part.
+* **Hamza, Belal, Tamer** (data) — "The preprocessing words", and why each cleaning step was needed in your notebook.
+* **Abdo, Baraa** (split and models) — step C in the steps table, and "The metrics".
+* **Adham, Jana, Seif** (results) — "The metrics", "What we found", and the charts in your part.
+* **Everyone** — "Things the doctor may ask".
