@@ -2,7 +2,7 @@ numpy
 pandas
 scikit-learn
 imbalanced-learn
-mlxtend
+apyori
 matplotlib
 seaborn
 openpyxl
